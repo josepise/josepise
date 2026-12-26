@@ -1,4 +1,7 @@
-![José Pineda · AI Engineer · Granada, España](./portada.svg)
+<picture>
+  <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/josepise/josepise/main/portada-movil.gif">
+  <img src="./portada.gif" width="100%" alt="José Pineda · AI Engineer · Granada, España. Tres agentes colaboran frente a la Alhambra. Google ADK, LangChain, LangGraph, Langfuse, MCP, A2A, Google Cloud, Vertex AI, Gemini, OpenAI y Claude.">
+</picture>
 
 En **Cívica** desarrollo agentes de IA y herramientas para seguir sus decisiones paso a paso. Cuando algo falla, quiero saber qué datos consultó el agente y por qué actuó así.
 
